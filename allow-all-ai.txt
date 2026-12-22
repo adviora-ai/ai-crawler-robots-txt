@@ -1,0 +1,12 @@
+# Allow AI search and AI training crawlers
+# If you block private paths under "User-agent: *", repeat those Disallow lines here.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
