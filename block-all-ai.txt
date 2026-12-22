@@ -1,0 +1,12 @@
+# Ask these AI bots not to access the site
+# ChatGPT-User and Perplexity-User may still visit when a person requests a page.
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /
